@@ -7,7 +7,7 @@
 ## jlreq-d TOC
 - [0. はじめに](https://github.com/w3c/jlreq-d/wiki/0.-はじめに)
 - [1. 日本語デジタルテキストの基礎](https://github.com/w3c/jlreq-d/wiki/1.-日本語デジタルテキストの基礎)
-  - [1.1 日本語の特徴](https://github.com/w3c/jlreq-d/wiki/1.1-日本語の特徴#11-日本語の特徴)
+  - [1.1 日本語の特徴](https://github.com/w3c/jlreq-d/wiki/1.-日本語デジタルテキストの基礎#11-日本語の特徴)
   - [1.2 日本語で使用する文字](https://github.com/w3c/jlreq-d/wiki/1.2-日本語で使用する文字)
   - [1.3 日本語の書体とフォント](https://github.com/w3c/jlreq-d/wiki/1.3-日本語の書体とフォント)
   - [1.4 日本語の組み方](https://github.com/w3c/jlreq-d/wiki/1.4-日本語の組み方)
