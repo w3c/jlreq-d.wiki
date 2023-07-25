@@ -20,3 +20,5 @@
 - [6. 読みやすさとアクセシビリティ](https://github.com/w3c/jlreq-d/wiki/6.-読みやすさとアクセシビリティ)
 - [7. 日本語フォントの要件](https://github.com/w3c/jlreq-d/wiki/7.-日本語フォントの要件)
 
+---
+[マークダウン練習用ページ](https://github.com/w3c/jlreq-d/wiki/マークダウン練習用ページ)
