@@ -10,7 +10,7 @@
   - [1.1 日本語の特徴](https://github.com/w3c/jlreq-d/wiki/1.-日本語デジタルテキストの基礎#11-日本語の特徴)
   - [1.2 日本語で使用する文字](https://github.com/w3c/jlreq-d/wiki/1.2-日本語で使用する文字)
   - [1.3 日本語の書体とフォント](https://github.com/w3c/jlreq-d/wiki/1.3-日本語の書体とフォント)
-  - [1.4 日本語の組み方](https://github.com/w3c/jlreq-d/wiki/1.4-日本語の組み方)
+  - [1.4 日本語の組み方入門](https://github.com/w3c/jlreq-d/wiki/1.4-日本語の組み方入門)
   - [1.5 日本語のテキスト](https://github.com/w3c/jlreq-d/wiki/1.5-日本語のテキスト)
   - [1.6 印刷とデジタルの違い](https://github.com/w3c/jlreq-d/wiki/1.6-印刷とデジタルの違い)
 - [2. 日本語の組み方の詳細](https://github.com/w3c/jlreq-d/wiki/2.-日本語の組み方の詳細)
