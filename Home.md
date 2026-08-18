@@ -1,5 +1,7 @@
 このページは[code - old-2025-wiki/README.md](https://github.com/w3c/jlreq-d/blob/gh-pages/drafts/old-2025-wiki/README.md)に移動しました。今後更新はされませんので、レポジトリをご覧ください。
 
+なお、このjlreq-dのwikiの中では、[howto‐ブラウザからの編集の方法](https://github.com/w3c/jlreq-d/wiki/howto%E2%80%90%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E9%9B%86%E3%81%AE%E6%96%B9%E6%B3%95)と[マークダウン練習用ページ](https://github.com/w3c/jlreq-d/wiki/%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3%E7%B7%B4%E7%BF%92%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8)の2ページのみ現在でもアクティブですのでご活用ください。
+
 
 # jlreq-d
 ## Status
