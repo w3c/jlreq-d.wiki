@@ -1,3 +1,6 @@
+このページは[code - old-2025-wiki/README.md](https://github.com/w3c/jlreq-d/blob/gh-pages/drafts/old-2025-wiki/README.md)に移動しました。今後更新はされませんので、レポジトリをご覧ください。
+
+
 # jlreq-d
 ## Status
 
